@@ -242,7 +242,7 @@ Campus de programación de alto rendimiento centrado en colaboración entre pare
 <td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
 <table>
 <tr>
-<td width="60" valign="top"><img src="https://aer-automation.com/wp-content/uploads/2025/06/INSTITUT-ANNA-GIRONELLA1.jpg" width="48" alt="Institut Anna Gironella" /></td>
+<td width="60" valign="top"><img src="https://agora.xtec.cat/insagmundet/wp-content/uploads/usu2223/2026/11/Logo-per-veure-AGM-200x200.jpg" width="48" alt="Institut Anna Gironella" /></td>
 <td valign="top">
 
 ### ASIR — FP Superior en Sistemas Informáticos
@@ -307,13 +307,11 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
 
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top" style="padding:6px;">
-<div style="border:1px solid #30363d;border-radius:10px;padding:12px;">
+<div align="center">
 
-<b>Lenguajes</b><br><br>
+<b>Lenguajes</b>
 
+<p>
 <img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript" />&nbsp;
 <img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt="TypeScript" />&nbsp;
 <img src="https://skillicons.dev/icons?i=python" width="36" height="36" alt="Python" />&nbsp;
@@ -324,62 +322,44 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 <img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML" />&nbsp;
 <img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS" />&nbsp;
 <img src="https://skillicons.dev/icons?i=bash" width="36" height="36" alt="Bash" />
+</p>
 
-</div>
-</td>
-<td width="50%" align="center" valign="top" style="padding:6px;">
-<div style="border:1px solid #30363d;border-radius:10px;padding:12px;">
+<b>Frontend</b>
 
-<b>Frontend</b><br><br>
-
+<p>
 <img src="https://skillicons.dev/icons?i=react" width="36" height="36" alt="React" />&nbsp;
 <img src="https://skillicons.dev/icons?i=next" width="36" height="36" alt="Next.js" />&nbsp;
 <img src="https://skillicons.dev/icons?i=angular" width="36" height="36" alt="Angular" />
+</p>
 
-</div>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top" style="padding:6px;">
-<div style="border:1px solid #30363d;border-radius:10px;padding:12px;">
+<b>Backend</b>
 
-<b>Backend</b><br><br>
-
+<p>
 <img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node.js" />&nbsp;
 <img src="https://skillicons.dev/icons?i=nestjs" width="36" height="36" alt="NestJS" />&nbsp;
 <img src="https://skillicons.dev/icons?i=laravel" width="36" height="36" alt="Laravel" />
+</p>
 
-</div>
-</td>
-<td width="50%" align="center" valign="top" style="padding:6px;">
-<div style="border:1px solid #30363d;border-radius:10px;padding:12px;">
+<b>Bases de datos</b>
 
-<b>Bases de datos</b><br><br>
-
+<p>
 <img src="https://skillicons.dev/icons?i=postgres" width="36" height="36" alt="PostgreSQL" />&nbsp;
 <img src="https://skillicons.dev/icons?i=mysql" width="36" height="36" alt="MySQL" />&nbsp;
 <img src="https://skillicons.dev/icons?i=mongodb" width="36" height="36" alt="MongoDB" />
+</p>
 
-</div>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top" style="padding:6px;">
-<div style="border:1px solid #30363d;border-radius:10px;padding:12px;">
+<b>Herramientas</b>
 
-<b>Herramientas</b><br><br>
-
+<p>
 <img src="https://skillicons.dev/icons?i=docker" width="36" height="36" alt="Docker" />&nbsp;
 <img src="https://skillicons.dev/icons?i=linux" width="36" height="36" alt="Linux" />&nbsp;
 <img src="https://skillicons.dev/icons?i=firebase" width="36" height="36" alt="Firebase" />&nbsp;
 <img src="https://skillicons.dev/icons?i=supabase" width="36" height="36" alt="Supabase" />&nbsp;
 <img src="https://skillicons.dev/icons?i=git" width="36" height="36" alt="Git" />&nbsp;
 <img src="https://skillicons.dev/icons?i=vercel" width="36" height="36" alt="Vercel" />
+</p>
 
 </div>
-</td>
-</tr>
-</table>
 
 ---
 
