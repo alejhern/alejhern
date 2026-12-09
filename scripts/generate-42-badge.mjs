@@ -5,12 +5,31 @@
  * Si no están configurados, conserva el SVG de reserva y termina sin errores.
  */
 
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUTPUT = path.join(ROOT, 'assets', '42-badge.svg');
+
+// Opcional: credenciales locales en un fichero .env.42 (no versionado).
+async function loadLocalEnv() {
+  try {
+    const content = await readFile(path.join(ROOT, '.env.42'), 'utf8');
+    for (const line of content.split('\n')) {
+      const match = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);
+      if (match && !process.env[match[1]]) {
+        process.env[match[1]] = match[2].replace(/^['"]|['"]$/g, '');
+      }
+    }
+  } catch {
+    // Sin fichero local: se usan las variables de entorno del workflow.
+  }
+}
+
+await loadLocalEnv();
+
+class CloudflareBlockError extends Error {}
 
 const LOGIN = (process.env.FORTYTWO_LOGIN || 'alejhern').trim();
 const UID = process.env.FORTYTWO_UID?.trim();
@@ -131,6 +150,7 @@ async function getAccessToken() {
   }
   if (!response.ok) {
     const detail = await errorBody(response);
+    if (/just a moment|cf-challenge/i.test(detail)) throw new CloudflareBlockError(detail);
     throw new Error(`No se pudo obtener el token de la API de 42 (HTTP ${response.status}): ${detail}`);
   }
 
@@ -148,7 +168,9 @@ async function main() {
     { headers },
   );
   if (!userRes.ok) {
-    throw new Error(`No se pudo obtener el usuario ${LOGIN} (HTTP ${userRes.status}): ${await errorBody(userRes)}`);
+    const detail = await errorBody(userRes);
+    if (/just a moment|cf-challenge/i.test(detail)) throw new CloudflareBlockError(detail);
+    throw new Error(`No se pudo obtener el usuario ${LOGIN} (HTTP ${userRes.status}): ${detail}`);
   }
   const user = await userRes.json();
 
@@ -193,6 +215,12 @@ async function main() {
 }
 
 main().catch((error) => {
+  if (error instanceof CloudflareBlockError) {
+    console.warn(
+      'Cloudflare bloqueó la API de 42 desde GitHub Actions. Se conserva el badge anterior.',
+    );
+    process.exit(0);
+  }
   console.error(error.message);
   process.exit(1);
 });
