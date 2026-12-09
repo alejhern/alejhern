@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Mapa de commits con Invaders en preparación">
+  <rect x="1" y="1" width="998" height="258" rx="12" fill="#1a1b26" stroke="#30363d"/>
+  <g fill="#6ea8fe">
+    <rect x="80" y="70" width="18" height="14"/><rect x="104" y="70" width="18" height="14"/><rect x="128" y="70" width="18" height="14"/>
+    <rect x="80" y="92" width="18" height="14"/><rect x="104" y="92" width="18" height="14"/><rect x="128" y="92" width="18" height="14"/>
+  </g>
+  <g fill="#f2c14e">
+    <rect x="170" y="70" width="18" height="14"/><rect x="194" y="70" width="18" height="14"/><rect x="218" y="70" width="18" height="14"/>
+    <rect x="170" y="92" width="18" height="14"/><rect x="194" y="92" width="18" height="14"/><rect x="218" y="92" width="18" height="14"/>
+  </g>
+  <g fill="#f7768e">
+    <rect x="260" y="70" width="18" height="14"/><rect x="284" y="70" width="18" height="14"/><rect x="308" y="70" width="18" height="14"/>
+    <rect x="260" y="92" width="18" height="14"/><rect x="284" y="92" width="18" height="14"/><rect x="308" y="92" width="18" height="14"/>
+  </g>
+  <text x="500" y="88" font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="24" font-weight="bold" fill="#e6edf3" text-anchor="middle">👾 Commit Invaders</text>
+  <text x="500" y="124" font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="15" fill="#a9b1d6" text-anchor="middle">La animación se genera automáticamente con la GitHub Action</text>
+  <text x="500" y="190" font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="13" fill="#6d7a9c" text-anchor="middle">Fuente: tu contribution graph · se actualiza cada día</text>
+</svg>
