@@ -54,9 +54,6 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 
 <table width="100%">
 <tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
 <td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=nearbysensor.com&sz=128" width="48" alt="Nearby Sensor" /></td>
 <td valign="top">
 
@@ -81,16 +78,10 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
 
 <br>
 
 <table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
 <tr>
 <td width="60" align="center" valign="top">💻</td>
 <td valign="top">
@@ -110,16 +101,10 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
 
 <br>
 
 <table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
 <tr>
 <td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=uab.cat&sz=128" width="48" alt="Universitat Autònoma de Barcelona" /></td>
 <td valign="top">
@@ -142,16 +127,10 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
 
 <br>
 
 <table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
 <tr>
 <td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=sigmaaie.org&sz=128" width="48" alt="SIGMA Gestió Universitària AIE" /></td>
 <td valign="top">
@@ -169,9 +148,6 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <img src="https://img.shields.io/badge/JavaScript-F7768E?style=flat-square" alt="JavaScript" />
 </p>
 
-</td>
-</tr>
-</table>
 </td>
 </tr>
 </table>
@@ -206,9 +182,6 @@ Proyecto desarrollado para profundizar en **Server-Side Rendering** y flujos de 
 
 <table width="100%">
 <tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
 <td width="60" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/42_Logo.svg" width="48" alt="42" /></td>
 <td valign="top">
 
@@ -231,16 +204,10 @@ Campus de programación de alto rendimiento centrado en colaboración entre pare
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
 
 <br>
 
 <table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
 <tr>
 <td width="60" valign="top"><img src="https://agora.xtec.cat/insagmundet/wp-content/uploads/usu2223/2026/11/Logo-per-veure-AGM-200x200.jpg" width="48" alt="Institut Anna Gironella" /></td>
 <td valign="top">
@@ -264,16 +231,10 @@ Configuración, administración y mantenimiento de sistemas informáticos, redes
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
 
 <br>
 
 <table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
 <tr>
 <td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=salleurl.edu&sz=128" width="48" alt="La Salle Gràcia" /></td>
 <td valign="top">
@@ -294,9 +255,6 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 
 </details>
 
-</td>
-</tr>
-</table>
 </td>
 </tr>
 </table>
