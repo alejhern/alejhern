@@ -288,9 +288,8 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
 
 <div align="center">
-<table>
-<tr>
-<td align="center" valign="top" width="50%">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;">
+<div align="center" style="flex:1;min-width:280px;">
 
 <b>Lenguajes</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=bash,c,cpp,python,css,html,java,js,ts,php" alt="Bash, C, C++, Python, CSS, HTML, Java, JavaScript, TypeScript, PHP" />
@@ -299,8 +298,8 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 <b>Herramientas</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=docker,linux,firebase,supabase,git,vercel" alt="Docker, Linux, Firebase, Supabase, Git, Vercel" />
 
-</td>
-<td align="center" valign="top" width="50%">
+</div>
+<div align="center" style="flex:1;min-width:280px;">
 
 <b>Frontend</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=react,next,angular" alt="React, Next.js, Angular" />
@@ -313,9 +312,7 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 <b>Bases de datos</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
 
-</td>
-</tr>
-</table>
+</div>
 </div>
 
 ---
