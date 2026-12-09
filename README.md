@@ -287,27 +287,36 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
 
-<p align="center"><b>Lenguajes</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,java,php" alt="JavaScript, TypeScript, Python, C, C++, Java, PHP" /></p>
+<div align="center">
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
 
-<p align="center"><b>Frontend</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=react,next,angular,html,css" alt="React, Next.js, Angular, HTML, CSS" /></p>
+<b>Lenguajes</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=bash,c,cpp,python,css,html,java,js,ts,php" alt="Bash, C, C++, Python, CSS, HTML, Java, JavaScript, TypeScript, PHP" />
 
-<p align="center"><b>Backend</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel" alt="Node.js, NestJS, Laravel" /></p>
+<br/><br/>
+<b>Herramientas</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=docker,linux,firebase,supabase,git,vercel" alt="Docker, Linux, Firebase, Supabase, Git, Vercel" />
 
-<p align="center"><b>Bases de datos</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" /></p>
+</td>
+<td align="center" valign="top" width="50%">
 
-<p align="center"><b>Herramientas</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=git,docker,firebase,postman,linux" alt="Git, Docker, Firebase, Postman, Linux" /></p>
+<b>Frontend</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=react,next,angular" alt="React, Next.js, Angular" />
 
-<p align="center">
-<img src="https://img.shields.io/badge/REST%20APIs-6EA8FE?style=flat-square" alt="REST APIs" />
-<img src="https://img.shields.io/badge/WebSockets-F2C14E?style=flat-square" alt="WebSockets" />
-<img src="https://img.shields.io/badge/Bash-F7768E?style=flat-square" alt="Bash" />
-<img src="https://img.shields.io/badge/Apache-6EA8FE?style=flat-square" alt="Apache" />
-</p>
+<br/><br/>
+<b>Backend</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel" alt="Node.js, NestJS, Laravel" />
+
+<br/><br/>
+<b>Bases de datos</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
+
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
