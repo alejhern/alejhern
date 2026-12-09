@@ -61,7 +61,8 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <td valign="top">
 
 ### Full-Stack Developer — Nearby Sensor
-📅 *03/2024 – 06/2025* · 📍 Barcelona
+
+📅 _03/2024 – 06/2025_ · 📍 Barcelona
 
 - Desarrollé dashboards IoT en tiempo real con integraciones **WebSocket** para actualizaciones en vivo.
 - Implementé automatización de procesos con agentes y scripts en **Python** para eliminar cuellos de botella manuales.
@@ -95,7 +96,8 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <td valign="top">
 
 ### Desarrollador Full-Stack en prácticas
-📅 *01/2022 – 12/2022*
+
+📅 _01/2022 – 12/2022_
 
 - Contribuí al rediseño del sitio web con una interfaz responsive y moderna, lo que ayudó a **aumentar el tráfico en un 40 %**.
 
@@ -123,7 +125,8 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <td valign="top">
 
 ### Técnico informático — Universitat Autònoma de Barcelona
-📅 *03/2023 – 03/2024*
+
+📅 _03/2023 – 03/2024_
 
 - Gestioné bases de datos académicas **Oracle** aplicando reglas de validación estrictas para garantizar la integridad de los registros.
 - Desarrollé aplicaciones internas con **Oracle APEX** para automatizar procesos administrativos manuales y propensos a errores.
@@ -154,7 +157,8 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <td valign="top">
 
 ### Desarrollador web en prácticas — SIGMA Gestió Universitària AIE
-📅 *02/2019 – 09/2019*
+
+📅 _02/2019 – 09/2019_
 
 - Apliqué buenas prácticas de UI/UX con HTML, CSS y JavaScript para mejorar la navegación del portal.
 - Refactoricé consultas backend para optimizar la carga de vistas dinámicas.
@@ -209,7 +213,8 @@ Proyecto desarrollado para profundizar en **Server-Side Rendering** y flujos de 
 <td valign="top">
 
 ### 42 Barcelona — Desarrollo y Arquitectura de Software Avanzada
-📅 *En curso* · Fundación Telefónica
+
+📅 _En curso_ · Fundación Telefónica
 
 Campus de programación de alto rendimiento centrado en colaboración entre pares y retos orientados a proyectos.
 
@@ -241,7 +246,8 @@ Campus de programación de alto rendimiento centrado en colaboración entre pare
 <td valign="top">
 
 ### ASIR — FP Superior en Sistemas Informáticos
-📅 *2023 · Barcelona*
+
+📅 _2023 · Barcelona_
 
 Configuración, administración y mantenimiento de sistemas informáticos, redes locales y despliegue de infraestructura web. Experiencia práctica en seguridad, administración de bases de datos relacionales e integración de sistemas operativos de red.
 
@@ -263,7 +269,8 @@ Configuración, administración y mantenimiento de sistemas informáticos, redes
 <td valign="top">
 
 ### DAW — FP Superior en Desarrollo de Aplicaciones Web
-📅 *2019 · La Salle Gràcia*
+
+📅 _2019 · La Salle Gràcia_
 
 Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicaciones web, diseño de interfaces y despliegue en arquitecturas cliente-servidor.
 
@@ -328,26 +335,42 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
   </a>
 </p>
 
-
----
+<p align="center">
+   <img src="assets/alejhern-42-skills.svg" alt="alejhern's 42 skills badge" />
+   <img src="assets/alejhern-42-projects.svg" alt="alejhern's 42 projects badge" />
+</p>
 
 ## 📊 Analíticas
 
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
+<div align="center">
 
-<p align="center">
-<img src="https://img.shields.io/github/followers/alejhern?style=for-the-badge&logo=github&label=Followers&color=6EA8FE" alt="Seguidores" />
-<img src="https://img.shields.io/github/contributors/alejhern/alejhern?style=for-the-badge&label=Contributors&color=F2C14E" alt="Contribuidores" />
-<img src="https://img.shields.io/github/watchers/alejhern/alejhern?style=for-the-badge&label=Watchers&color=F7768E" alt="Observadores" />
-<img src="https://komarev.com/ghpvc/?username=alejhern&label=Profile%20views&color=6ea8fe&style=for-the-badge" alt="Visitas al perfil" />
-<img src="https://img.shields.io/github/commit-activity/y/alejhern/alejhern?style=for-the-badge&color=6EA8FE" alt="Commits al año" />
-<img src="https://img.shields.io/github/commit-activity/m/alejhern/alejhern?style=for-the-badge&color=F2C14E" alt="Commits al mes" />
-<img src="https://img.shields.io/github/last-commit/alejhern/alejhern?style=for-the-badge&color=F7768E" alt="Último commit" />
-</p>
+<table border="0">
+<tr>
+<td width="50%" align="center" valign="middle">
 
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alejhern&bg_color=1a1b26&color=e6edf3&title_color=6ea8fe&line=6ea8fe&point=f2c14e&area=true&area_color=f7768e&border_color=30363d&radius=10&days=60&custom_title=Mapa%20de%20commits" alt="Mapa de commits" />
-</p>
+### 📊 GitHub Stats
+
+<img src="https://img.shields.io/github/followers/alejhern?style=for-the-badge&logo=github&label=Followers&color=6EA8FE" />
+<img src="https://img.shields.io/github/contributors/alejhern/alejhern?style=for-the-badge&label=Contributors&color=F2C14E" />
+<img src="https://img.shields.io/github/watchers/alejhern/alejhern?style=for-the-badge&label=Watchers&color=F7768E" />
+<img src="https://komarev.com/ghpvc/?username=alejhern&label=Profile%20views&color=6ea8fe&style=for-the-badge" />
+<img src="https://img.shields.io/github/commit-activity/y/alejhern/alejhern?style=for-the-badge&color=6EA8FE" />
+<img src="https://img.shields.io/github/commit-activity/m/alejhern/alejhern?style=for-the-badge&color=F2C14E" />
+<img src="https://img.shields.io/github/last-commit/alejhern/alejhern?style=for-the-badge&color=F7768E" />
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+### 🔥 Contribution Streak
+
+<img height="180" src="https://streak-stats.demolab.com?user=alejhern&theme=tokyonight&hide_border=true" />
+
+</td>
+</tr>
+</table>
+
+</div>
 
 <div align="center">
 <picture>
@@ -356,9 +379,3 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
   <img src="assets/commit-invaders-placeholder.svg" width="100%" alt="Mapa de commits con Space Invaders" />
 </picture>
 </div>
-
-<p align="center"><sub>La animación de Invaders se genera a partir de tus contribuciones reales y se actualiza cada día.</sub></p>
-
-<p align="center">
-<img height="160" src="https://streak-stats.demolab.com?user=alejhern&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
-</p>

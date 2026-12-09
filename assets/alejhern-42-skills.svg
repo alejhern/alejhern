@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+
+<!-- Terminal window -->
+<rect width="800" height="520" fill="#000000" rx="6" ry="6" />
+<rect x="1" y="1" width="798" height="518" fill="#0D1117" rx="5" ry="5" />
+
+<!-- Terminal header -->
+<rect x="1" y="1" width="798" height="36" fill="#161B22" rx="5" ry="5" />
+
+<!-- Traffic lights -->
+<g transform="translate(20, 18)">
+  <circle cx="0" cy="0" r="6" fill="#FF5F56" stroke="#E0443E" stroke-width="0.5" />
+  <circle cx="20" cy="0" r="6" fill="#FFBD2E" stroke="#DEA123" stroke-width="0.5" />
+  <circle cx="40" cy="0" r="6" fill="#27C93F" stroke="#1AAB29" stroke-width="0.5" />
+</g>
+
+<!-- Title -->
+<text x="400" y="23" text-anchor="middle" fill="#C9D1D9" font-size="13" font-family="monospace" font-weight="bold">
+  alejhern@42 — skills
+</text>
+
+<!-- Command line -->
+<g transform="translate(20, 76)">
+  <text font-size="14" font-family="monospace">
+    <tspan fill="#39D353">alejhern</tspan>
+    <tspan fill="#58A6FF">@42:</tspan>
+    <tspan fill="#58A6FF">~$</tspan>
+    <tspan dx="8" fill="#C9D1D9">ls -la ./skills </tspan>
+    <tspan fill="#39D353">▋</tspan>
+  </text>
+</g><line x1="0" y1="88" x2="800" y2="88" stroke="#30363D" stroke-width="1" />
+<g transform="translate(0, 110)">
+  <text font-size="13" font-weight="bold" font-family="monospace">
+    <tspan x="20" fill="#FF7B72">SKILL</tspan>
+    <tspan x="520" fill="#FF7B72">LEVEL</tspan>
+  </text>
+</g>
+<line x1="0" y1="115" x2="800" y2="115" stroke="#30363D" stroke-width="1" />
+  <g transform="translate(0, 137)">
+    <text font-size="14" font-family="monospace">
+      <tspan x="20" fill="#7D8590">/* C Piscine */</tspan>
+    </text>
+  </g>
+  <line x1="20" y1="146" x2="780" y2="146" 
+        stroke="#30363D" stroke-width="1" stroke-dasharray="2,1" opacity="0.5" />
+    <g transform="translate(0, 163)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Unix</tspan>
+        <tspan x="520" fill="#FFCA28">8.96</tspan>
+      </text>
+    </g><line x1="0" y1="172" x2="800" y2="172" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 189)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Rigor</tspan>
+        <tspan x="520" fill="#8B949E">5.24</tspan>
+      </text>
+    </g><line x1="0" y1="198" x2="800" y2="198" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 215)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Algorithms &amp; AI</tspan>
+        <tspan x="520" fill="#8B949E">5.15</tspan>
+      </text>
+    </g><line x1="0" y1="224" x2="800" y2="224" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 241)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Adaptation &amp; creativity</tspan>
+        <tspan x="520" fill="#8B949E">5.07</tspan>
+      </text>
+    </g><line x1="0" y1="250" x2="800" y2="250" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 267)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Group &amp; interpersonal</tspan>
+        <tspan x="520" fill="#8B949E">0.79</tspan>
+      </text>
+    </g><line x1="0" y1="276" x2="800" y2="276" stroke="#30363D" stroke-width="1" />
+  <g transform="translate(0, 293)">
+    <text font-size="14" font-family="monospace">
+      <tspan x="20" fill="#7D8590">/* 42cursus */</tspan>
+    </text>
+  </g>
+  <line x1="20" y1="302" x2="780" y2="302" 
+        stroke="#30363D" stroke-width="1" stroke-dasharray="2,1" opacity="0.5" />
+    <g transform="translate(0, 319)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Network &amp; system administration</tspan>
+        <tspan x="520" fill="#FFCA28">8.92</tspan>
+      </text>
+    </g><line x1="0" y1="328" x2="800" y2="328" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 345)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Rigor</tspan>
+        <tspan x="520" fill="#FFCA28">7.61</tspan>
+      </text>
+    </g><line x1="0" y1="354" x2="800" y2="354" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 371)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Object-oriented programming</tspan>
+        <tspan x="520" fill="#8B949E">5.65</tspan>
+      </text>
+    </g><line x1="0" y1="380" x2="800" y2="380" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 397)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Imperative programming</tspan>
+        <tspan x="520" fill="#8B949E">5.18</tspan>
+      </text>
+    </g><line x1="0" y1="406" x2="800" y2="406" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 423)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Unix</tspan>
+        <tspan x="520" fill="#8B949E">4.35</tspan>
+      </text>
+    </g><line x1="0" y1="432" x2="800" y2="432" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 449)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Algorithms &amp; AI</tspan>
+        <tspan x="520" fill="#8B949E">4.09</tspan>
+      </text>
+    </g><line x1="0" y1="458" x2="800" y2="458" 
+              stroke="#30363D" stroke-width="1" opacity="0.15" />
+    <g transform="translate(0, 475)">
+      <text font-size="13" font-family="monospace">
+        <tspan x="20" fill="#79C0FF">Graphics</tspan>
+        <tspan x="520" fill="#8B949E">3.43</tspan>
+      </text>
+    </g><line x1="0" y1="484" x2="800" y2="484" stroke="#30363D" stroke-width="1" />
+</svg>
