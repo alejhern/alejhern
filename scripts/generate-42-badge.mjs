@@ -12,14 +12,16 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUTPUT = path.join(ROOT, 'assets', '42-badge.svg');
 
-const LOGIN = process.env.FORTYTWO_LOGIN || 'alejhern';
-const UID = process.env.FORTYTWO_UID;
-const SECRET = process.env.FORTYTWO_SECRET;
+const LOGIN = (process.env.FORTYTWO_LOGIN || 'alejhern').trim();
+const UID = process.env.FORTYTWO_UID?.trim();
+const SECRET = process.env.FORTYTWO_SECRET?.trim();
 
 if (!UID || !SECRET) {
   console.warn('FORTYTWO_UID / FORTYTWO_SECRET no configurados: se conserva el badge de reserva.');
   process.exit(0);
 }
+
+console.log(`Credenciales de 42 cargadas: UID (${UID.length} caracteres), SECRET (${SECRET.length} caracteres).`);
 
 const COLORS = {
   surface: '#1a1b26',
@@ -64,26 +66,64 @@ function buildSvg({ level, projects, coalition, updated }) {
 `;
 }
 
-async function main() {
-  const tokenRes = await fetch('https://api.intra.42.fr/oauth/token', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      grant_type: 'client_credentials',
-      client_id: UID,
-      client_secret: SECRET,
-    }),
-  });
-  if (!tokenRes.ok) {
-    throw new Error(`No se pudo obtener el token de la API de 42 (HTTP ${tokenRes.status})`);
+async function errorBody(response) {
+  try {
+    const raw = await response.text();
+    let safe = raw.replace(/\s+/g, ' ').trim();
+    for (const secret of [SECRET, UID]) {
+      if (secret && secret.length > 3) safe = safe.replaceAll(secret, '[REDACTED]');
+    }
+    return safe.slice(0, 300) || '(cuerpo vacío)';
+  } catch {
+    return '(no se pudo leer el cuerpo)';
   }
-  const { access_token: token } = await tokenRes.json();
-  if (!token) throw new Error('La API de 42 no devolvió access_token');
+}
+
+async function requestToken(contentType, body) {
+  return fetch('https://api.intra.42.fr/oauth/token', {
+    method: 'POST',
+    headers: { 'Content-Type': contentType, Accept: 'application/json' },
+    body,
+  });
+}
+
+async function getAccessToken() {
+  const params = new URLSearchParams({
+    grant_type: 'client_credentials',
+    client_id: UID,
+    client_secret: SECRET,
+  });
+
+  let response = await requestToken('application/x-www-form-urlencoded', params.toString());
+  if (!response.ok) {
+    const detail = await errorBody(response);
+    console.warn(`Token rechazado con form-urlencoded (HTTP ${response.status}): ${detail}`);
+    response = await requestToken(
+      'application/json',
+      JSON.stringify({
+        grant_type: 'client_credentials',
+        client_id: UID,
+        client_secret: SECRET,
+      }),
+    );
+  }
+  if (!response.ok) {
+    const detail = await errorBody(response);
+    throw new Error(`No se pudo obtener el token de la API de 42 (HTTP ${response.status}): ${detail}`);
+  }
+
+  const data = await response.json();
+  if (!data.access_token) throw new Error('La API de 42 no devolvió access_token');
+  return data.access_token;
+}
+
+async function main() {
+  const token = await getAccessToken();
 
   const headers = { Authorization: `Bearer ${token}` };
   const userRes = await fetch(`https://api.intra.42.fr/v2/users/${encodeURIComponent(LOGIN)}`, { headers });
   if (!userRes.ok) {
-    throw new Error(`No se pudo obtener el usuario ${LOGIN} (HTTP ${userRes.status})`);
+    throw new Error(`No se pudo obtener el usuario ${LOGIN} (HTTP ${userRes.status}): ${await errorBody(userRes)}`);
   }
   const user = await userRes.json();
 
