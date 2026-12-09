@@ -1,0 +1,133 @@
+#!/usr/bin/env node
+/**
+ * Genera assets/42-badge.svg con las estadísticas públicas del perfil de 42.
+ * Requiere los secrets FORTYTWO_UID y FORTYTWO_SECRET (OAuth client_credentials).
+ * Si no están configurados, conserva el SVG de reserva y termina sin errores.
+ */
+
+import { mkdir, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const OUTPUT = path.join(ROOT, 'assets', '42-badge.svg');
+
+const LOGIN = process.env.FORTYTWO_LOGIN || 'alejhern';
+const UID = process.env.FORTYTWO_UID;
+const SECRET = process.env.FORTYTWO_SECRET;
+
+if (!UID || !SECRET) {
+  console.warn('FORTYTWO_UID / FORTYTWO_SECRET no configurados: se conserva el badge de reserva.');
+  process.exit(0);
+}
+
+const COLORS = {
+  surface: '#1a1b26',
+  panel: '#6ea8fe',
+  border: '#313244',
+  text: '#e6edf3',
+  muted: '#a9b1d6',
+  faint: '#6d7a9c',
+  blue: '#6ea8fe',
+  yellow: '#f2c14e',
+  red: '#f7768e',
+};
+
+const escapeXml = (value) =>
+  String(value ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&apos;');
+
+const text = (x, y, value, { size = 14, fill = COLORS.text, weight = 'normal', anchor = 'start' } = {}) =>
+  `<text x="${x}" y="${y}" font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}">${escapeXml(value)}</text>`;
+
+function buildSvg({ level, projects, coalition, updated }) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" role="img" aria-label="Estadísticas de 42 de ${escapeXml(LOGIN)}">
+  <rect x="1" y="1" width="638" height="188" rx="14" fill="${COLORS.surface}" stroke="${COLORS.border}"/>
+  <rect x="18" y="20" width="104" height="150" rx="10" fill="${COLORS.panel}"/>
+  ${text(70, 98, '42', { size: 58, weight: 'bold', fill: COLORS.surface, anchor: 'middle' })}
+  ${text(70, 126, 'BARCELONA', { size: 11, weight: 'bold', fill: COLORS.surface, anchor: 'middle' })}
+  ${text(146, 52, LOGIN, { size: 26, weight: 'bold', fill: COLORS.text })}
+  ${text(146, 76, 'Estudiante en 42 Barcelona', { size: 12, fill: COLORS.muted })}
+  <line x1="146" y1="92" x2="620" y2="92" stroke="${COLORS.border}"/>
+  ${text(146, 120, 'NIVEL', { size: 11, fill: COLORS.muted })}
+  ${text(146, 147, level, { size: 22, weight: 'bold', fill: COLORS.yellow })}
+  ${text(288, 120, 'PROYECTOS', { size: 11, fill: COLORS.muted })}
+  ${text(288, 147, projects, { size: 18, weight: 'bold', fill: COLORS.red })}
+  ${text(476, 120, 'COALICIÓN', { size: 11, fill: COLORS.muted })}
+  ${text(476, 147, coalition, { size: 16, weight: 'bold', fill: COLORS.blue })}
+  ${text(146, 173, `Actualizado el ${updated} · vía API de 42`, { size: 10, fill: COLORS.faint })}
+</svg>
+`;
+}
+
+async function main() {
+  const tokenRes = await fetch('https://api.intra.42.fr/oauth/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      grant_type: 'client_credentials',
+      client_id: UID,
+      client_secret: SECRET,
+    }),
+  });
+  if (!tokenRes.ok) {
+    throw new Error(`No se pudo obtener el token de la API de 42 (HTTP ${tokenRes.status})`);
+  }
+  const { access_token: token } = await tokenRes.json();
+  if (!token) throw new Error('La API de 42 no devolvió access_token');
+
+  const headers = { Authorization: `Bearer ${token}` };
+  const userRes = await fetch(`https://api.intra.42.fr/v2/users/${encodeURIComponent(LOGIN)}`, { headers });
+  if (!userRes.ok) {
+    throw new Error(`No se pudo obtener el usuario ${LOGIN} (HTTP ${userRes.status})`);
+  }
+  const user = await userRes.json();
+
+  const cursusUsers = user.cursus_users ?? [];
+  const mainCursus =
+    cursusUsers.find((c) => (c.cursus?.name ?? '').toLowerCase().includes('42cursus')) ??
+    [...cursusUsers].sort((a, b) => (b.level ?? 0) - (a.level ?? 0))[0];
+
+  const level = mainCursus ? Number(mainCursus.level ?? 0).toFixed(2) : '—';
+
+  const allProjects = user.projects_users ?? [];
+  const cursusProjects = mainCursus?.cursus?.id
+    ? allProjects.filter((p) => (p.cursus_ids ?? []).includes(mainCursus.cursus.id))
+    : allProjects;
+  const validated = cursusProjects.filter((p) => p.status === 'validated').length;
+  const projects = cursusProjects.length ? `${validated} / ${cursusProjects.length}` : '—';
+
+  let coalition = '—';
+  try {
+    const coalitionRes = await fetch(
+      `https://api.intra.42.fr/v2/users/${encodeURIComponent(LOGIN)}/coalitions`,
+      { headers },
+    );
+    if (coalitionRes.ok) {
+      const coalitions = await coalitionRes.json();
+      coalition = (coalitions[0]?.name ?? '—').slice(0, 14);
+    }
+  } catch {
+    // La coalición es opcional: no invalidamos el badge si falla.
+  }
+
+  const svg = buildSvg({
+    level,
+    projects,
+    coalition,
+    updated: new Date().toISOString().slice(0, 10),
+  });
+
+  await mkdir(path.dirname(OUTPUT), { recursive: true });
+  await writeFile(OUTPUT, svg, 'utf8');
+  console.log(`Badge de 42 generado en ${OUTPUT} (nivel ${level}, proyectos ${projects}).`);
+}
+
+main().catch((error) => {
+  console.error(error.message);
+  process.exit(1);
+});
