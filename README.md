@@ -323,10 +323,11 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 <div style="height:2px;width:64px;background-color:#F7768E;margin-bottom:12px"></div>
 
 <p align="center">
-<a href="https://profile.intra.42.fr/users/alejhern"><img src="assets/42-badge.svg" width="640" alt="Estadísticas de 42 de alejhern" /></a>
+  <a href="https://42cv.dev">
+    <img src="https://42cv.dev/api/badge/cmxgcoj9y000c0kpbpyyzskio/stats?cursusId=21&coalitionId=206" alt="alejhern's 42 stats" />
+  </a>
 </p>
 
-<p align="center"><sub>El badge se actualiza automáticamente con la API de 42 mediante una GitHub Action.</sub></p>
 
 ---
 
