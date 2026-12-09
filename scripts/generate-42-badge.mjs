@@ -66,6 +66,28 @@ function buildSvg({ level, projects, coalition, updated }) {
 `;
 }
 
+const BROWSER_HEADERS = {
+  'User-Agent':
+    'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+  Accept: 'application/json',
+};
+
+async function fetchWithRetry(url, options = {}, attempts = 3) {
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    const response = await fetch(url, {
+      ...options,
+      headers: { ...BROWSER_HEADERS, ...options.headers },
+    });
+    if (response.ok || [400, 401, 403, 404].includes(response.status)) {
+      const body = await response.clone().text();
+      const isChallenge = /just a moment|cf-challenge|cf-browser-verification/i.test(body);
+      if (!isChallenge || attempt === attempts) return response;
+    }
+    console.warn(`Respuesta ${response.status} de la API de 42 (intento ${attempt}/${attempts}), reintentando...`);
+    await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+  }
+}
+
 async function errorBody(response) {
   try {
     const raw = await response.text();
@@ -80,9 +102,9 @@ async function errorBody(response) {
 }
 
 async function requestToken(contentType, body) {
-  return fetch('https://api.intra.42.fr/oauth/token', {
+  return fetchWithRetry('https://api.intra.42.fr/oauth/token', {
     method: 'POST',
-    headers: { 'Content-Type': contentType, Accept: 'application/json' },
+    headers: { 'Content-Type': contentType },
     body,
   });
 }
@@ -121,7 +143,10 @@ async function main() {
   const token = await getAccessToken();
 
   const headers = { Authorization: `Bearer ${token}` };
-  const userRes = await fetch(`https://api.intra.42.fr/v2/users/${encodeURIComponent(LOGIN)}`, { headers });
+  const userRes = await fetchWithRetry(
+    `https://api.intra.42.fr/v2/users/${encodeURIComponent(LOGIN)}`,
+    { headers },
+  );
   if (!userRes.ok) {
     throw new Error(`No se pudo obtener el usuario ${LOGIN} (HTTP ${userRes.status}): ${await errorBody(userRes)}`);
   }
@@ -143,7 +168,7 @@ async function main() {
 
   let coalition = '—';
   try {
-    const coalitionRes = await fetch(
+    const coalitionRes = await fetchWithRetry(
       `https://api.intra.42.fr/v2/users/${encodeURIComponent(LOGIN)}/coalitions`,
       { headers },
     );
