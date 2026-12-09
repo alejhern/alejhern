@@ -21,10 +21,6 @@
 
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:16px;">
-
 Desarrollador **Full-Stack** especializado en aplicaciones web escalables, sistemas de automatización y visualización de datos IoT en tiempo real mediante dashboards interactivos. Trabajo con **React** y **Next.js** en aplicaciones modernas y herramientas internas, con foco en el rendimiento, la arquitectura limpia y la toma de decisiones basada en datos.
 
 Actualmente amplío mis conocimientos de ingeniería de software y arquitectura de sistemas en **42 Barcelona**, un campus de programación de alto rendimiento basado en **aprendizaje entre pares** y retos orientados a proyectos. Esta experiencia ha reforzado mi autonomía, capacidad de resolución de problemas y mentalidad orientada a resultados.
@@ -42,23 +38,13 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <img src="https://img.shields.io/badge/WebSockets-F7768E?style=flat-square" alt="WebSockets" />
 </p>
 
-</td>
-</tr>
-</table>
-
 ---
 
 ## 💼 Experiencia profesional
 
 <div style="height:2px;width:64px;background-color:#F2C14E;margin-bottom:12px"></div>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=nearbysensor.com&sz=128" width="48" alt="Nearby Sensor" /></td>
-<td valign="top">
+<img align="left" width="48" src="https://www.google.com/s2/favicons?domain=nearbysensor.com&sz=128" alt="Nearby Sensor" />
 
 ### Full-Stack Developer — Nearby Sensor
 
@@ -78,24 +64,11 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <img src="https://img.shields.io/badge/Git-F2C14E?style=flat-square" alt="Git" />
 </p>
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<br clear="all" />
 
 <br>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" align="center" valign="top">💻</td>
-<td valign="top">
-
-### Desarrollador Full-Stack en prácticas
+### 💻 Desarrollador Full-Stack en prácticas
 
 📅 _01/2022 – 12/2022_
 
@@ -107,22 +80,9 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-F7768E?style=flat-square" alt="HTML/CSS" />
 </p>
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-
 <br>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=uab.cat&sz=128" width="48" alt="Universitat Autònoma de Barcelona" /></td>
-<td valign="top">
+<img align="left" width="48" src="https://www.google.com/s2/favicons?domain=uab.cat&sz=128" alt="Universitat Autònoma de Barcelona" />
 
 ### Técnico informático — Universitat Autònoma de Barcelona
 
@@ -139,22 +99,11 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <img src="https://img.shields.io/badge/Bash-6EA8FE?style=flat-square" alt="Bash" />
 </p>
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<br clear="all" />
 
 <br>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=sigmaaie.org&sz=128" width="48" alt="SIGMA Gestió Universitària AIE" /></td>
-<td valign="top">
+<img align="left" width="48" src="https://www.google.com/s2/favicons?domain=sigmaaie.org&sz=128" alt="SIGMA Gestió Universitària AIE" />
 
 ### Desarrollador web en prácticas — SIGMA Gestió Universitària AIE
 
@@ -169,22 +118,13 @@ Mi trayectoria incluye integración de APIs, automatización de flujos, optimiza
 <img src="https://img.shields.io/badge/JavaScript-F7768E?style=flat-square" alt="JavaScript" />
 </p>
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<br clear="all" />
 
 ---
 
 ## 🚀 Proyectos destacados
 
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
-
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
 
 ### DevTTer — Clon de Twitter
 
@@ -194,23 +134,13 @@ Proyecto desarrollado para profundizar en **Server-Side Rendering** y flujos de 
 
 <p align="center"><img src="https://skillicons.dev/icons?i=next,firebase,react,ts" alt="Next.js, Firebase, React, TypeScript" /></p>
 
-</td>
-</tr>
-</table>
-
 ---
 
 ## 🎓 Formación
 
 <div style="height:2px;width:64px;background-color:#F7768E;margin-bottom:12px"></div>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/42_Logo.svg" width="48" alt="42" /></td>
-<td valign="top">
+<img align="left" width="48" src="https://upload.wikimedia.org/wikipedia/commons/8/8d/42_Logo.svg" alt="42" />
 
 ### 42 Barcelona — Desarrollo y Arquitectura de Software Avanzada
 
@@ -228,22 +158,11 @@ Campus de programación de alto rendimiento centrado en colaboración entre pare
 
 </details>
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<br clear="all" />
 
 <br>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" valign="top"><img src="https://aer-automation.com/wp-content/uploads/2025/06/INSTITUT-ANNA-GIRONELLA1.jpg" width="48" alt="Institut Anna Gironella" /></td>
-<td valign="top">
+<img align="left" width="48" src="https://aer-automation.com/wp-content/uploads/2025/06/INSTITUT-ANNA-GIRONELLA1.jpg" alt="Institut Anna Gironella" />
 
 ### ASIR — FP Superior en Sistemas Informáticos
 
@@ -251,22 +170,11 @@ Campus de programación de alto rendimiento centrado en colaboración entre pare
 
 Configuración, administración y mantenimiento de sistemas informáticos, redes locales y despliegue de infraestructura web. Experiencia práctica en seguridad, administración de bases de datos relacionales e integración de sistemas operativos de red.
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<br clear="all" />
 
 <br>
 
-<table width="100%">
-<tr>
-<td style="border:1px solid #30363d;border-radius:10px;padding:14px;">
-<table>
-<tr>
-<td width="60" valign="top"><img src="https://www.google.com/s2/favicons?domain=salleurl.edu&sz=128" width="48" alt="La Salle Gràcia" /></td>
-<td valign="top">
+<img align="left" width="48" src="https://www.google.com/s2/favicons?domain=salleurl.edu&sz=128" alt="La Salle Gràcia" />
 
 ### DAW — FP Superior en Desarrollo de Aplicaciones Web
 
@@ -274,12 +182,7 @@ Configuración, administración y mantenimiento de sistemas informáticos, redes
 
 Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicaciones web, diseño de interfaces y despliegue en arquitecturas cliente-servidor.
 
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+<br clear="all" />
 
 ---
 
@@ -287,33 +190,21 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
 
-<div align="center">
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;">
-<div align="center" style="flex:1;min-width:280px;">
+<p align="center">
+<span><b>Lenguajes</b><br/><img src="https://skillicons.dev/icons?i=bash,c,cpp,python,css,html,java,js,ts,php" width="360" alt="Bash, C, C++, Python, CSS, HTML, Java, JavaScript, TypeScript, PHP" /></span>
+&nbsp;&nbsp;&nbsp;
+<span><b>Frontend</b><br/><img src="https://skillicons.dev/icons?i=react,next,angular" width="120" alt="React, Next.js, Angular" /></span>
+</p>
 
-<b>Lenguajes</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=bash,c,cpp,python,css,html,java,js,ts,php" alt="Bash, C, C++, Python, CSS, HTML, Java, JavaScript, TypeScript, PHP" />
+<p align="center">
+<span><b>Herramientas</b><br/><img src="https://skillicons.dev/icons?i=docker,linux,firebase,supabase,git,vercel" width="220" alt="Docker, Linux, Firebase, Supabase, Git, Vercel" /></span>
+&nbsp;&nbsp;&nbsp;
+<span><b>Backend</b><br/><img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel" width="120" alt="Node.js, NestJS, Laravel" /></span>
+</p>
 
-<br/><br/>
-<b>Herramientas</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=docker,linux,firebase,supabase,git,vercel" alt="Docker, Linux, Firebase, Supabase, Git, Vercel" />
-
-</div>
-<div align="center" style="flex:1;min-width:280px;">
-
-<b>Frontend</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=react,next,angular" alt="React, Next.js, Angular" />
-
-<br/><br/>
-<b>Backend</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel" alt="Node.js, NestJS, Laravel" />
-
-<br/><br/>
-<b>Bases de datos</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
-
-</div>
-</div>
+<p align="center">
+<span><b>Bases de datos</b><br/><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" width="120" alt="PostgreSQL, MySQL, MongoDB" /></span>
+</p>
 
 ---
 
@@ -328,6 +219,49 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 </p>
 
 <p align="center"><sub>CISCO · CISCO · Founderz</sub></p>
+
+---
+
+## 🏆 Hackathones y fortalezas
+
+<div style="height:2px;width:64px;background-color:#F7768E;margin-bottom:12px"></div>
+
+<p align="center"><b>Hackathones</b></p>
+<p align="center">
+<img src="https://img.shields.io/badge/NASA%20Space%20Apps-6EA8FE?style=for-the-badge&logo=nasa" alt="NASA Space Apps Challenge" />
+<img src="https://img.shields.io/badge/Cassini%20Hackathon-F2C14E?style=for-the-badge" alt="Cassini Hackathon" />
+</p>
+
+<p align="center"><sub>Datos abiertos y satelitales para retos de la Tierra y el espacio · tecnología espacial de la UE para acción climática y sostenibilidad</sub></p>
+
+<p align="center"><b>Fortalezas</b></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Adaptabilidad-6EA8FE?style=flat-square" alt="Adaptabilidad y aprendizaje continuo" />
+<img src="https://img.shields.io/badge/Automatizaci%C3%B3n-F2C14E?style=flat-square" alt="Automatización de procesos" />
+<img src="https://img.shields.io/badge/Pensamiento%20anal%C3%ADtico-F7768E?style=flat-square" alt="Pensamiento analítico" />
+<img src="https://img.shields.io/badge/Resoluci%C3%B3n%20colaborativa-6EA8FE?style=flat-square" alt="Resolución colaborativa de problemas" />
+<img src="https://img.shields.io/badge/Dise%C3%B1o%20centrado%20en%20el%20usuario-F2C14E?style=flat-square" alt="Diseño centrado en el usuario" />
+</p>
+
+---
+
+## 🌍 Idiomas
+
+<div style="height:2px;width:64px;background-color:#F2C14E;margin-bottom:12px"></div>
+
+<p align="center">
+<b>🇪🇸 Español</b> &nbsp;&nbsp;&nbsp;&nbsp; <b>🏴 Catalán</b> &nbsp;&nbsp;&nbsp;&nbsp; <b>🇬🇧 Inglés</b>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Nativo-F2C14E?style=for-the-badge" alt="Español: nativo" />
+&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Nativo-6EA8FE?style=for-the-badge" alt="Catalán: nativo" />
+&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/B2-F7768E?style=for-the-badge" alt="Inglés: B2" />
+</p>
+<p align="center">
+<span style="color:#F2C14E">■■■■■</span> &nbsp;&nbsp;&nbsp; <span style="color:#6EA8FE">■■■■■</span> &nbsp;&nbsp;&nbsp; <span style="color:#F7768E">■■■■□</span>
+</p>
 
 ---
 
@@ -351,7 +285,7 @@ Ciclo completo de desarrollo: creación, integración y mantenimiento de aplicac
 <div style="height:2px;width:64px;background-color:#6EA8FE;margin-bottom:12px"></div>
 <div align="center">
 
-<table border="0">
+<table border="0" width="100%">
 <tr>
 <td width="50%" align="center" valign="middle">
 
